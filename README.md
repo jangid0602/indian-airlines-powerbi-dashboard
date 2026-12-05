@@ -4,7 +4,7 @@
 An interactive **Power BI** dashboard analyzing Indian airline operations across **customer experience (ratings)**, **passenger volume**, **demand trends**, and **estimated profit contribution** across carriers, routes, and destination cities.
 
 ## Dashboard Preview
-![Indian Airlines Dashboard](Airline overview.png)
+![Indian Airlines Dashboard](Airlineoverview.png)
 
 ## Key Business Areas Covered
 - **Customer Experience:** Compared carrier ratings across airlines (such as Air India, IndiGo, Akasa Air, Star Air, and SpiceJet) to spot service and rating gaps.
